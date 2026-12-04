@@ -1,0 +1,6 @@
+{
+  "name": "美国儿科学会(AAP)育儿守护卡 · 全套图鉴工作室",
+  "description": "基于《美国儿科学会育儿百科(第8版 · 0-5岁)》打造的72张九卷完整育儿守护卡与典藏星空卡背图鉴工作室，全套72张同款复古鎏金手绘原画与1张星空卡背100%满卷完稿，支持3D翻卡、A4排版打印、原画抽卡与结构化导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
